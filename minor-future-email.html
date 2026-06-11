@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minor Future Begins Email</title>
+  <style>
+    :root {
+      --black: #020202;
+      --cream: #f7f3ea;
+      --sand: #dfce9c;
+      --gold: #b79634;
+      --footer: #292929;
+      --ink: #111;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #efefef;
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.35;
+    }
+
+    .email {
+      width: min(100%, 416px);
+      margin: 0 auto;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, .12);
+    }
+
+    .intro {
+      padding: 30px 28px 0;
+      background: #fff;
+      text-align: center;
+    }
+
+    .logo {
+      width: 82px;
+      display: block;
+      margin: 0 28px 49px auto;
+    }
+
+    .headline {
+      max-width: 318px;
+      margin: 0 auto 48px;
+      font-size: 27px;
+      line-height: 1.23;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+
+    .girl {
+      width: 100%;
+      max-width: 328px;
+      display: block;
+      margin: 0 auto -28px;
+    }
+
+    .scallop {
+      position: relative;
+      padding: 52px 22px 48px;
+      background: var(--sand);
+      text-align: center;
+    }
+
+    .scallop::before {
+      content: "";
+      position: absolute;
+      top: -54px;
+      left: -8%;
+      right: -8%;
+      height: 110px;
+      background:
+        radial-gradient(ellipse at 20% 100%, var(--sand) 0 48%, transparent 49%),
+        radial-gradient(ellipse at 50% 100%, var(--sand) 0 48%, transparent 49%),
+        radial-gradient(ellipse at 80% 100%, var(--sand) 0 48%, transparent 49%);
+      background-size: 38% 100%;
+      background-position: left top, center top, right top;
+      background-repeat: no-repeat;
+      pointer-events: none;
+    }
+
+    .greeting {
+      position: relative;
+      max-width: 332px;
+      margin: 0 auto 38px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .2px;
+    }
+
+    .greeting strong {
+      display: block;
+      margin-bottom: 22px;
+    }
+
+    .account-box {
+      position: relative;
+      max-width: 372px;
+      margin: 0 auto 36px;
+      padding: 28px 18px 26px;
+      background: var(--black);
+      color: #fff;
+      text-align: left;
+      font-size: 13px;
+      letter-spacing: .4px;
+    }
+
+    .account-box p {
+      margin: 0 0 20px;
+    }
+
+    .account-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .marker {
+      display: inline-block;
+      padding: 1px 6px 2px;
+      border-radius: 5px;
+      background: var(--gold);
+      color: #fff;
+      font-weight: 800;
+      line-height: 1;
+      text-decoration: none;
+    }
+
+    .account-box .marker {
+      color: var(--black);
+    }
+
+    .boy {
+      display: block;
+      width: 100%;
+      max-width: 313px;
+      margin: 0 auto;
+      border-radius: 45px;
+    }
+
+    .next {
+      padding: 46px 34px 54px;
+      background: #fff;
+      text-align: center;
+    }
+
+    .next h2 {
+      margin: 0 0 32px;
+      font-size: 33px;
+      line-height: 1.1;
+      font-weight: 500;
+      letter-spacing: 3px;
+    }
+
+    .next p {
+      max-width: 315px;
+      margin: 0 auto 20px;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .feedback-section {
+      padding: 0 0 40px;
+      background: #fff;
+    }
+
+    .feedback {
+      display: grid;
+      grid-template-columns: 139px 1fr;
+      gap: 24px;
+      align-items: center;
+      padding: 17px 22px 15px;
+      border-radius: 13px;
+      background: #e7e2d8;
+      text-align: left;
+    }
+
+    .feedback img {
+      width: 100%;
+      display: block;
+      border-radius: 13px;
+    }
+
+    .feedback h2 {
+      margin: 0 0 10px;
+      font-size: 29px;
+      line-height: 1.03;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+
+    .feedback p {
+      margin: 0 0 9px;
+      font-size: 18px;
+      line-height: 1.12;
+      font-weight: 500;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 5px;
+      background: var(--gold);
+      color: #101010;
+      font-size: 11px;
+      font-weight: 900;
+      text-decoration: none;
+    }
+
+    .help {
+      display: grid;
+      grid-template-columns: 1fr 122px;
+      gap: 12px;
+      align-items: center;
+      width: calc(100% - 56px);
+      margin: 47px auto 0;
+      padding: 16px 18px;
+      border-radius: 9px;
+      background: var(--cream);
+      text-align: left;
+    }
+
+    .help p {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.16;
+    }
+
+    .help .marker {
+      color: #fff;
+    }
+
+    .help img {
+      width: 122px;
+      display: block;
+    }
+
+    .cheers {
+      padding: 18px 24px 44px;
+      background: #fff;
+      text-align: center;
+      font-size: 19px;
+      font-weight: 500;
+      letter-spacing: 1px;
+      line-height: 1.3;
+    }
+
+    .pattern {
+      height: 31px;
+      background:
+        radial-gradient(circle at 12px 9px, var(--gold) 0 6px, transparent 7px),
+        radial-gradient(circle at 43px 19px, var(--gold) 0 7px, transparent 8px),
+        radial-gradient(circle at 80px 8px, var(--gold) 0 5px, transparent 6px),
+        linear-gradient(135deg, transparent 0 30%, var(--gold) 31% 42%, transparent 43% 100%),
+        #fff;
+      background-size: 92px 31px;
+    }
+
+    .footer {
+      padding: 24px 20px 27px;
+      background: var(--footer);
+      color: #fff;
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 430px) {
+      .intro {
+        padding-left: 7vw;
+        padding-right: 7vw;
+      }
+
+      .headline {
+        font-size: clamp(24px, 6.5vw, 27px);
+      }
+
+      .scallop {
+        padding-left: 5.5vw;
+        padding-right: 5.5vw;
+      }
+
+      .next h2 {
+        font-size: clamp(29px, 7.9vw, 33px);
+      }
+
+      .feedback {
+        grid-template-columns: 34% 1fr;
+        gap: 17px;
+      }
+
+      .feedback h2 {
+        font-size: clamp(25px, 7vw, 29px);
+      }
+
+      .feedback p {
+        font-size: clamp(16px, 4.4vw, 18px);
+      }
+
+      .help {
+        width: calc(100% - 44px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="email" aria-label="Minor future welcome email preview">
+    <section class="intro">
+      <img class="logo" src="minor-future-email-assets/logo.png" alt="The Alternative Bank logo">
+      <h1 class="headline">This is where the future begins for [MINOR'S FIRSTNAME]!</h1>
+      <img class="girl" src="minor-future-email-assets/girl.png" alt="Smiling school girl waving">
+    </section>
+
+    <section class="scallop">
+      <div class="greeting">
+        <strong>Dear [First Name],</strong>
+        <p>We are so glad you have taken this important first step to set up a future-focused account for [MINOR'S FIRSTNAME]with us on the alternative side.</p>
+      </div>
+
+      <div class="account-box">
+        <p>Let's kick things off with<br>[MINOR'S FIRSTNAME]'s account details:</p>
+        <p>Account Name -<br>Account Number - XXXXXXXXXX<br>Billing Account Number - XXXXXXXXXX(for your transaction charges only).</p>
+        <p>You can read more about why this account is only for your transaction charges <a class="marker" href="#">here.</a></p>
+        <p>Account Type -<br>Currency -</p>
+      </div>
+
+      <img class="boy" src="minor-future-email-assets/boy.png" alt="Smiling school boy waving">
+    </section>
+
+    <section class="next">
+      <h2>What's Next?</h2>
+      <p><a class="marker" href="#">Download the AltBank app</a> and manage [MINOR'SFIRSTNAME]'saccount activity anytime, anywhere, right from your phone.</p>
+      <p><a class="marker" href="#">Get an AltCard</a> for [MINOR'SFIRSTNAME] to easily shop, spend, and stay in control every day. We will deliver it right to your doorstep.</p>
+      <p>Worried about school fees? <a class="marker" href="#">Use Edufund</a> to ease the pressure right now and pay later.</p>
+    </section>
+
+    <section class="feedback-section">
+      <div class="feedback">
+        <img src="minor-future-email-assets/feedback-person.png" alt="Smiling feedback representative">
+        <div>
+          <h2>We'd love your feedback!</h2>
+          <p>Tell us about your onboarding experience.</p>
+          <a class="button" href="#">CLICK HERE</a>
+        </div>
+      </div>
+
+      <div class="help">
+        <p>If you have any requests, you can log and track them on the <a class="marker" href="#">Customer Portal.</a></p>
+        <img src="minor-future-email-assets/support-icons.png" alt="Question and help chat icons">
+      </div>
+    </section>
+
+    <section class="cheers">Here's to new beginnings<br>and shared success.</section>
+
+    <div class="pattern" aria-hidden="true"></div>
+
+    <footer class="footer">
+      Your Partner,<br>
+      The Alternative Bank
+    </footer>
+  </main>
+</body>
+</html>
